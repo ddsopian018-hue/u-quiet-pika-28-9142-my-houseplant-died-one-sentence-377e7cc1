@@ -6,6 +6,8 @@
 
 Escalating ordeals, final straw: the houseplant survived drought, the radiator, and a toddler's safety-scissor haircut, then let go after googly eyes were glued to its last leaf for a selfie. One sentence, written to `entry.txt`.
 
+Technique: the googly-eyes hinge turns a list of physical ordeals into a dignity wound — the plant endures neglect and damage, but dies of embarrassment once it can finally see itself, so "saw clearly" and "let go" land as the same beat.
+
 ## Run it
 
 ```sh
